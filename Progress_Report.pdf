@@ -1,0 +1,135 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /Resources << /Font << /F1 4 0 R >> >> /MediaBox [0 0 612 792] /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2875 >>
+stream
+BT
+/F1 12 Tf
+50 740 Td
+(One-page Progress Report ‚Äî Grocery Chat App \(G_APP\)) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Student: M.Tech, IIT Patan) Tj
+0 -14 Td
+(Project: Grocery Chat App ‚Äî Backend + Frontend) Tj
+0 -14 Td
+(Status snapshot date: 29 December 2025) Tj
+0 -14 Td
+(Overall completion: ~50% \(as reported\)) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Summary) Tj
+0 -14 Td
+(The Grocery Chat App \(G_APP\) integrates a Python backend with a React-based frontend to provide grocery shopping assistance via chat. Core modules include user authentication, product management, chat messaging, and helper utilities \(OTP, token auth, logging\). The repository contains both admin and user services plus a frontend under `g_app_frontend`. Backend and frontend scaffolds are present; key features and APIs are partially implemented.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Completed) Tj
+0 -14 Td
+(- Project skeleton with backend and frontend directories and a virtual environment.) Tj
+0 -14 Td
+(- Authentication utilities and controllers exist for admin and user.) Tj
+0 -14 Td
+(- Product model/controller scaffolding and chat backend helpers are present.) Tj
+0 -14 Td
+(- React frontend scaffold with `src/` and `public/` folders.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Remaining work) Tj
+0 -14 Td
+(- Complete product CRUD and chat endpoints; finish schemas and validations.) Tj
+0 -14 Td
+(- Implement role-based access control, error handling, and tests.) Tj
+0 -14 Td
+(- Build frontend pages, integrate auth and chat UI, and run E2E tests.) Tj
+0 -14 Td
+(- Add CI, Dockerization, and deployment scripts.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Risks & Issues) Tj
+0 -14 Td
+(- Partial implementations may delay integration testing.) Tj
+0 -14 Td
+(- Missing CI/CD and deployment automation.) Tj
+0 -14 Td
+(- Security review needed for tokens and password handling.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Estimated timeline \(suggested\)) Tj
+0 -14 Td
+(- 1 week: Finish backend endpoints and unit tests.) Tj
+0 -14 Td
+(- 1 week: Implement frontend auth and chat UI.) Tj
+0 -14 Td
+(- 1 week: Integration testing and Docker setup.) Tj
+0 -14 Td
+(- 1 week: Final polishing and demo preparation.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Next steps \(7 days\)) Tj
+0 -14 Td
+(- Complete backend endpoints and test coverage.) Tj
+0 -14 Td
+(- Implement frontend login/signup and mock chat UI.) Tj
+0 -14 Td
+(- Add Dockerfile for backend and npm build for frontend.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Testing strategy) Tj
+0 -14 Td
+(- Pytest for backend unit/integration tests; Cypress/Playwright for frontend E2E.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Deliverables) Tj
+0 -14 Td
+(- Working APIs, React frontend, test suite, Docker/deployment guide, and demo.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(Contact & support) Tj
+0 -14 Td
+(I can convert this into PDF, Word, or slides on request and implement any remaining items.) Tj
+0 -14 Td
+( ) Tj
+0 -14 Td
+(\(Generated: 29 Dec 2025\)) Tj
+0 -14 Td
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000247 00000 n 
+0000000317 00000 n 
+trailer
+<<
+/Size 6
+/Root 1 0 R
+>>
+startxref
+3244
+%%EOF
